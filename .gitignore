@@ -1,0 +1,48 @@
+# --- Unity Generated (Thư mục rác của Unity - QUAN TRỌNG NHẤT) ---
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# --- Asset meta data (Không được xóa file .meta, nhưng file tạm thì bỏ) ---
+!/[Aa]ssets/**/*.meta
+/[Aa]ssets/Plugins/Editor/JetBrains*
+
+# --- IDE (File rác do Visual Studio / VS Code sinh ra) ---
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# --- OS Generated (File rác của Windows/Mac) ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# --- Builds (File game đã đóng gói, không up lên git) ---
+*.apk
+*.aab
+*.unitypackage
+
+# --- Other Tools / Plugins ---
+.bezisidekick/
